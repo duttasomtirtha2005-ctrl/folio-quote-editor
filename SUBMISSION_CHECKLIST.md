@@ -4,12 +4,12 @@
 
 ## Required submission links and files
 
-| Deliverable | Current status | Location / next action |
-| --- | --- | --- |
-| 1. GitHub repository | Public repository created; source publication verification pending | https://github.com/duttasomtirtha2005-ctrl/folio-quote-editor |
-| 2. Public working prototype | **Deployed and tested without login** | https://quote-editor-omega.vercel.app/ |
-| 3. Detailed implementation notes | **Prepared** | [IMPLEMENTATION_NOTES.md](IMPLEMENTATION_NOTES.md) |
-| 4. PowerPoint presentation | **Prepared with actual screenshots; final visual check in progress** | [PROJECT_PRESENTATION.pptx](PROJECT_PRESENTATION.pptx) and [PRESENTATION_OUTLINE.md](PRESENTATION_OUTLINE.md) |
+| Deliverable                      | Current status                                            | Location / next action                                                                                        |
+| -------------------------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| 1. GitHub repository             | **Source and submission materials pushed**                | https://github.com/duttasomtirtha2005-ctrl/folio-quote-editor                                                 |
+| 2. Public working prototype      | **Deployed and tested without login**                     | https://quote-editor-omega.vercel.app/                                                                        |
+| 3. Detailed implementation notes | **Prepared**                                              | [IMPLEMENTATION_NOTES.md](IMPLEMENTATION_NOTES.md)                                                            |
+| 4. PowerPoint presentation       | **Completed with embedded screenshots and speaker notes** | [PROJECT_PRESENTATION.pptx](PROJECT_PRESENTATION.pptx) and [PRESENTATION_OUTLINE.md](PRESENTATION_OUTLINE.md) |
 
 The public prototype uses Vercel production hosting. It is not an AI tool preview, dashboard URL or localhost server. Twelve browser tests passed against that exact domain in fresh browser contexts with no Vercel login cookies. Do not submit the Vercel project dashboard URL.
 
@@ -27,23 +27,32 @@ The public prototype uses Vercel production hosting. It is not an AI tool previe
 - [x] React + TypeScript, CSS, Vitest and browser testing match the suggested tools in FE-042.
 - [x] Production build passed; no backend or environment variables required.
 - [x] Actual prototype screenshots captured for the presentation and report.
-- [ ] Confirm all source files, notes and presentation are visible in the public repository.
+- [x] Source files, notes, screenshots and presentation committed and pushed to the public repository.
 - [ ] Open every final submitted link while signed out.
 - [ ] Submit the links and files through the internship's requested channel.
 
 ## Vercel deployment settings
 
-| Setting | Value |
-| --- | --- |
-| Framework | Vite |
-| Root directory | The directory containing `package.json`; use `./` if the source contents are at the repository root |
-| Install command | `npm ci` |
-| Build command | `npm run build` |
-| Output directory | `dist` |
-| Node.js | 24.x recommended |
-| Environment variables | None |
+| Setting               | Value                                                                                               |
+| --------------------- | --------------------------------------------------------------------------------------------------- |
+| Framework             | Vite                                                                                                |
+| Root directory        | The directory containing `package.json`; use `./` if the source contents are at the repository root |
+| Install command       | `npm ci`                                                                                            |
+| Build command         | `npm run build`                                                                                     |
+| Output directory      | `dist`                                                                                              |
+| Node.js               | 24.x recommended                                                                                    |
+| Environment variables | None                                                                                                |
 
 The first production deployment used Vercel's **Drop to Deploy** source ZIP workflow. GitHub auto-deploy is not automatically connected by that upload. Future UI changes require a new deployment or connecting the repository in Vercel project settings. Documentation-only updates do not change the running UI.
+
+## Verified automated checks
+
+- Production TypeScript/Vite build passed.
+- 15 unit tests passed.
+- 12 local desktop/mobile browser tests passed.
+- All 12 browser tests passed again against the public Vercel URL without login cookies.
+- [GitHub Actions run](https://github.com/duttasomtirtha2005-ctrl/folio-quote-editor/actions/runs/49014215346) completed successfully for the initial source commit.
+- PowerPoint package integrity, layout and first-party reimport checks passed.
 
 ## Simple manual steps before submission
 

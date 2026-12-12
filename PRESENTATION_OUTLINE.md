@@ -209,7 +209,7 @@ Fresh browser sessions passed all 12 interaction tests
 **Presenter cues**
 
 - Vercel reported Deployed to Production. All 12 browser tests passed against the public production domain in fresh browser contexts without login cookies.
-- The source repository has been created. Confirm that the source commit is visible before submitting its link.
+- Source and submission files have been committed and pushed to the public repository.
 - Use this PowerPoint file with the notes and both verified submission links.
 
 Evidence: Vercel production success page; public browser test results; SUBMISSION_CHECKLIST.md

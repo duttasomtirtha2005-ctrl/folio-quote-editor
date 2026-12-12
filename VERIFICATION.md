@@ -50,3 +50,7 @@ Vercel reported Deployed to Production for https://quote-editor-omega.vercel.app
 ## Presentation verification
 
 The 12-slide PowerPoint contains embedded screenshots of the actual prototype. Package integrity, layout/heading/font checks and first-party reimport passed. All slides were rendered and visually reviewed. Text, source notes and shared layouts remain editable. Native PowerPoint execution was not tested.
+
+## GitHub publication and CI
+
+Source and submission files were pushed to https://github.com/duttasomtirtha2005-ctrl/folio-quote-editor on main. The initial remote head was ec2eb1c0043bdb5688977d5c68ece2ed79c15af6. GitHub Actions run 49014215346 completed with conclusion success. The run executes npm ci, unit tests, the production build and the Chromium desktop/mobile browser suite on Ubuntu with Node.js 24. Final documentation/image revisions are committed separately.

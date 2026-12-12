@@ -121,7 +121,7 @@ The lockfile, `.gitignore`, CI workflow and `vercel.json` are included. Dependen
 4. In Vercel, choose **Add New → Project**, import that repository, and use the **Vite** preset.
 5. Set project root to this folder (repository root if you upload its contents directly), build command `npm run build`, and output directory `dist`. Deploy.
 
-No environment variables are necessary. Vercel's Vite integration is documented at https://vercel.com/docs/frameworks/frontend/vite. The first production deployment used Vercel’s Drop to Deploy workflow. Repository publication is tracked in SUBMISSION_CHECKLIST.md. The current deployed app is public at https://quote-editor-omega.vercel.app/. Future code changes require redeployment or connecting the GitHub repository to Vercel.
+No environment variables are necessary. Vercel's Vite integration is documented at https://vercel.com/docs/frameworks/frontend/vite. The first production deployment used Vercel’s Drop to Deploy workflow. The source and submission files are pushed to the public GitHub repository. CI runs on pushes and pull requests. The current deployed app is public at https://quote-editor-omega.vercel.app/. Future code changes require redeployment or connecting the GitHub repository to Vercel.
 
 ## Requirement coverage
 
