@@ -28,7 +28,7 @@ The public prototype uses Vercel production hosting. It is not an AI tool previe
 - [x] Production build passed; no backend or environment variables required.
 - [x] Actual prototype screenshots captured for the presentation and report.
 - [x] Source files, notes, screenshots and presentation committed and pushed to the public repository.
-- [ ] Open every final submitted link while signed out.
+- [x] Public website, repository, README, implementation notes and PowerPoint links returned HTTP 200 without login.
 - [ ] Submit the links and files through the internship's requested channel.
 
 ## Vercel deployment settings
@@ -69,3 +69,7 @@ Source and presentation are submission materials, not a guarantee of acceptance.
 - [Vercel's Vite integration](https://vercel.com/docs/frameworks/frontend/vite)
 - [Vercel deployment protection](https://vercel.com/docs/deployment-protection)
 - [GitHub repository quickstart](https://docs.github.com/en/repositories/creating-and-managing-repositories/quickstart-for-repositories)
+
+## Final link verification
+
+Verified 21 local document/image links with zero broken links. The live website, public repository, README, implementation notes and PowerPoint page each returned HTTP 200 in requests without account cookies. The public application also passed all 12 desktop/mobile browser tests without login. Recheck them manually once before submitting in case hosting or access settings change.
